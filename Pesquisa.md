@@ -1,4 +1,4 @@
-# Pesquisas Principais
+# Principais Pesquisas
 Todas as pesquisas realizadas no desenvolvimento do projeto são importantes, mas como em todos os projetos temos as principais pesquisas para a realização do projeto.
 
 - **Algoritmo K-Nearest Neighbors**
