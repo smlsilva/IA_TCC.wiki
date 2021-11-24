@@ -20,5 +20,5 @@ Artigo de Referência da Pesquisa (http://scholarpedia.org/article/K-nearest_nei
 
 - **Processamento dos dados**. Dados adquiridos por processamento envolvendo o computador para realizar tarefas mais eficazes computacionalmente.. Mais conhecido como PAD - (Processamento Automático de Dados) e PED - (Processamento Eletrônico de Dados), onde são utilzados computadores para processar dados como imagens, videos e todo tipo de conteúdo que contenha informações concretas sobre um determindado assunto, deixando mais fácil a compreensão e análise do mesmo.
 
-- **Melhorias no desenvolvimento**. Uma das principais melhorias que encotramos diante de pesquisas é em relação a biblioteca **face-recognition 1.3.0**, ela utiliza todo o reconhecimento da face e identificação em MEMÓRIA RAM isso gera perda de processos diante da execução em computadores inferiores computacionalmente.
+- **Melhorias no desenvolvimento**. Uma das principais melhorias que encontramos diante de pesquisas é em relação a biblioteca **face-recognition 1.3.0**, ela utiliza todo o reconhecimento da face e identificação em MEMÓRIA RAM isso gera perda de processos diante da execução em computadores inferiores computacionalmente.
 Documentação sobre a lib (https://pypi.org/project/face-recognition/)
