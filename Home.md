@@ -2,7 +2,7 @@
 UNIP - Universidade Paulista - Ribeirão Preto
 
 # Agradecimentos
-Dr(a) Alynne por nos orientar em nosso trabalho.
+Dr(a) Alynne Kitamura por nos orientar em nosso trabalho.
 
 # Integrantes
 - Luan Nardini
